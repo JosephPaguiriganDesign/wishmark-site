@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Wishmark</title>
+  
+  <link rel="icon" type="image/png" href="./icon-mark-4.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <style>
+  :root {
+    --travertine: #F5F2EC;
+    --ivory: #FAF8F4;
+    --limestone: #E7E1D6;
+    --ink: #111110;
+    --stone: #5A554E;
+    --champagne: #A6895B;
+    --cypress: #244234;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--travertine);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 36px 22px 72px; }
+  .nav {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    padding-bottom: 18px; border-bottom: 1px solid var(--limestone); margin-bottom: 36px;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
+  .brand img { width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--limestone); }
+  .brand span {
+    font-family: "Cormorant Garamond", Georgia, serif; font-size: 22px; font-weight: 600;
+    letter-spacing: 0.14em; text-transform: uppercase;
+  }
+  .nav-links { display: flex; gap: 18px; }
+  .nav-links a {
+    color: var(--stone); text-decoration: none; font-size: 12px;
+    letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600;
+  }
+  .nav-links a:hover, .nav-links a.active { color: var(--ink); }
+  .eyebrow {
+    font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--stone); margin: 0 0 10px;
+  }
+  h1 {
+    font-family: "Cormorant Garamond", Georgia, serif; font-size: 44px; font-weight: 500;
+    line-height: 1.08; margin: 0 0 16px; color: var(--ink);
+  }
+  h2 {
+    font-family: "Cormorant Garamond", Georgia, serif; font-size: 28px; font-weight: 500;
+    line-height: 1.2; margin: 32px 0 10px; color: var(--ink);
+  }
+  p, li { font-size: 15.5px; color: var(--stone); }
+  strong { color: var(--ink); }
+  .card {
+    background: var(--ivory); border: 1px solid var(--limestone); border-radius: 14px;
+    padding: 22px 24px; margin: 18px 0;
+  }
+  .card.accent { border-left: 3px solid var(--champagne); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 22px 0; }
+  .pill {
+    display: inline-block; background: var(--cypress); color: var(--ivory);
+    font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+    padding: 6px 12px; border-radius: 999px;
+  }
+  .footer {
+    margin-top: 52px; padding-top: 20px; border-top: 1px solid var(--limestone);
+    font-size: 13px; color: var(--stone); display: flex; flex-wrap: wrap;
+    justify-content: space-between; gap: 12px;
+  }
+  .footer a { color: var(--ink); text-decoration: none; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="./index.html"><img src="./icon-mark-4.png" alt="Wishmark" /><span>Wishmark</span></a>
+      <div class="nav-links">
+        <a href="./index.html">Overview</a>
+        <a href="./support.html">Support</a>
+        <a class="active" href="./privacy.html">Privacy</a>
+      </div>
+    </nav>
+
+    <p class="eyebrow">EFFECTIVE DECEMBER 17, 2026</p>
+    <h1>Privacy Policy</h1>
+    <p>Wishmark is designed to be private by default. Every birthday edit is unlisted and link-only, with zero ad tracking, zero social feeds, and zero forced sign-in to start building your list.</p>
+
+    <h2>1. Information We Collect</h2>
+    <div class="card">
+      <ul>
+        <li><strong>Local Lists (Before Publishing):</strong> Edits and wishes you create stay on your iPhone until you choose to publish a private share link.</li>
+        <li><strong>Sign in with Apple (On Publish Only):</strong> When you publish a private guest link, we authenticate with Sign in with Apple to associate your edits with an opaque Apple user identifier so only you can manage or delete them.</li>
+        <li><strong>Published Edit Data:</strong> Edit title, honoree first name, birthday date, spoiler setting, wish titles, optional store links, notes, and any item photos you upload.</li>
+        <li><strong>Guest Reservations (Zero Login):</strong> When a guest reserves a gift in Safari, we store their entered first name, optional note, and thank-you opt-in preference. A signed token is stored locally in the guest’s browser so they can release their own reservation.</li>
+      </ul>
+    </div>
+
+    <h2>2. Server-Enforced Spoiler Protection</h2>
+    <p>When an edit is set to <strong>Full Surprise</strong>, our servers omit all reservation details and counts from owner API responses until you choose to reveal gift givers after your birthday. In <strong>Count Only</strong> mode, only the aggregate reserved count is returned.</p>
+
+    <h2>3. No Ads, No Tracking, No Data Brokers</h2>
+    <p>Wishmark does not include third-party advertising SDKs, behavioral analytics trackers, or cross-app tracking. We never sell or rent personal data.</p>
+
+    <h2>4. Infrastructure &amp; Security</h2>
+    <p>Published edits and uploaded photos are hosted on Cloudflare Workers, D1, and R2 over HTTPS/TLS. Every shared guest page includes <code>noindex, nofollow</code> headers so private links are not indexed by search engines.</p>
+
+    <h2>5. Permanent Account Deletion (Apple Guideline 5.1.1(v))</h2>
+    <div class="card accent">
+      <p>You can permanently delete your account at any time inside the iPhone app under <strong>Settings → Account → Delete Account</strong>. Confirming deletion immediately revokes your Sign in with Apple connection, erases your user record, all published birthday edits, saved wishes, guest reservations, and hosted images, and disables every shared link permanently.</p>
+    </div>
+
+    <h2>6. Contact</h2>
+    <p>Questions about privacy or data removal? Email <a href="mailto:support@wishmark.app" style="color:var(--ink);">support@wishmark.app</a>.</p>
+
+    <footer class="footer">
+      <span>© 2026 Wishmark · Joseph Paguirigan</span>
+      <span><a href="./index.html">Home</a> · <a href="./support.html">Support</a></span>
+    </footer>
+  </div>
+</body>
+</html>

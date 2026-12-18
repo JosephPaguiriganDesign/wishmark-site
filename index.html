@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Wishmark — Spoiler-Free Birthday Lists</title>
+  <meta name="description" content="A quiet, spoiler-free birthday wishlist for iPhone. Save gifts from Safari in one tap and share a private link anyone can reserve without logging in." />
+  
+  <link rel="icon" type="image/png" href="./icon-mark-4.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&display=swap" rel="stylesheet" />
+
+  <style>
+  :root {
+    --travertine: #F5F2EC;
+    --ivory: #FAF8F4;
+    --limestone: #E7E1D6;
+    --ink: #111110;
+    --stone: #5A554E;
+    --champagne: #A6895B;
+    --cypress: #244234;
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--travertine);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Helvetica Neue", sans-serif;
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+  .wrap { max-width: 720px; margin: 0 auto; padding: 36px 22px 72px; }
+  .nav {
+    display: flex; align-items: center; justify-content: space-between; gap: 16px;
+    padding-bottom: 18px; border-bottom: 1px solid var(--limestone); margin-bottom: 36px;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); }
+  .brand img { width: 32px; height: 32px; border-radius: 8px; border: 1px solid var(--limestone); }
+  .brand span {
+    font-family: "Cormorant Garamond", Georgia, serif; font-size: 22px; font-weight: 600;
+    letter-spacing: 0.14em; text-transform: uppercase;
+  }
+  .nav-links { display: flex; gap: 18px; }
+  .nav-links a {
+    color: var(--stone); text-decoration: none; font-size: 12px;
+    letter-spacing: 0.14em; text-transform: uppercase; font-weight: 600;
+  }
+  .nav-links a:hover, .nav-links a.active { color: var(--ink); }
+  .eyebrow {
+    font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--stone); margin: 0 0 10px;
+  }
+  h1 {
+    font-family: "Cormorant Garamond", Georgia, serif; font-size: 44px; font-weight: 500;
+    line-height: 1.08; margin: 0 0 16px; color: var(--ink);
+  }
+  h2 {
+    font-family: "Cormorant Garamond", Georgia, serif; font-size: 28px; font-weight: 500;
+    line-height: 1.2; margin: 32px 0 10px; color: var(--ink);
+  }
+  p, li { font-size: 15.5px; color: var(--stone); }
+  strong { color: var(--ink); }
+  .card {
+    background: var(--ivory); border: 1px solid var(--limestone); border-radius: 14px;
+    padding: 22px 24px; margin: 18px 0;
+  }
+  .card.accent { border-left: 3px solid var(--champagne); }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; margin: 22px 0; }
+  .pill {
+    display: inline-block; background: var(--cypress); color: var(--ivory);
+    font-size: 11px; font-weight: 600; letter-spacing: 0.14em; text-transform: uppercase;
+    padding: 6px 12px; border-radius: 999px;
+  }
+  .footer {
+    margin-top: 52px; padding-top: 20px; border-top: 1px solid var(--limestone);
+    font-size: 13px; color: var(--stone); display: flex; flex-wrap: wrap;
+    justify-content: space-between; gap: 12px;
+  }
+  .footer a { color: var(--ink); text-decoration: none; }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="./index.html"><img src="./icon-mark-4.png" alt="Wishmark" /><span>Wishmark</span></a>
+      <div class="nav-links">
+        <a class="active" href="./index.html">Overview</a>
+        <a href="./support.html">Support</a>
+        <a href="./privacy.html">Privacy</a>
+      </div>
+    </nav>
+
+    <p class="eyebrow">SPOILER-FREE BIRTHDAY LISTS · IPHONE</p>
+    <h1>A calmer way to share a birthday list.</h1>
+    <p>Wishmark is a thoughtfully designed birthday wishlist app built for birthdays of all ages—without the clutter, ads, or awkward account walls.</p>
+
+    <div class="grid">
+      <div class="card">
+        <p class="eyebrow">01 · ONE-TAP SAVE</p>
+        <p><strong>Share straight from Safari.</strong> Save pieces from any store with titles, images, links, sizes, and notes.</p>
+      </div>
+      <div class="card">
+        <p class="eyebrow">02 · ZERO-LOGIN GUESTS</p>
+        <p><strong>Two taps in Mobile Safari.</strong> Friends, partners, and grandparents reserve gifts without downloading an app or creating an account.</p>
+      </div>
+      <div class="card">
+        <p class="eyebrow">03 · TRUE SURPRISE MODE</p>
+        <p><strong>Server-enforced privacy.</strong> Choose Full Surprise, Count Only, or Organizer View for managing Family Birthdays.</p>
+      </div>
+    </div>
+
+    <div class="card accent">
+      <span class="pill">One-Time Pro Pass · Zero Subscriptions</span>
+      <h2 style="margin-top:14px;">Every birthday. One time.</h2>
+      <p>Start free with your birthday edit, unlimited wishes, 1-tap Safari saving, and spoiler-free guest links. Upgrade once to Wishmark Pro with Apple Family Sharing included for up to 5 family members—no subscription, no ads, ever.</p>
+    </div>
+
+    <footer class="footer">
+      <span>© 2026 Wishmark · Joseph Paguirigan</span>
+      <span><a href="./privacy.html">Privacy Policy</a> · <a href="./support.html">Support</a></span>
+    </footer>
+  </div>
+</body>
+</html>
